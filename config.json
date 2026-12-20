@@ -1,0 +1,19 @@
+{
+  "cash": 15,
+  "shipping": 3,
+  "packaging": 0.2,
+  "searches": [
+    {"q": "game boy advance jeu", "max": 6},
+    {"q": "nintendo ds jeu", "max": 6},
+    {"q": "game boy color jeu", "max": 6},
+    {"q": "ps2 jeu", "max": 6},
+    {"q": "lot jeux retro", "max": 8}
+  ],
+  "prices": {
+    "pokemon rubis": 30,
+    "pokemon saphir": 30,
+    "pokemon emeraude": 60,
+    "mario kart ds": 18,
+    "zelda minish cap": 35
+  }
+}
